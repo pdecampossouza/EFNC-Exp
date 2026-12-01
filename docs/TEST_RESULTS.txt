@@ -1,0 +1,16 @@
+test_exp_operators (test_core.ModelTests.test_exp_operators) ... ok
+test_expert_immutable_and_dont_care (test_core.ModelTests.test_expert_immutable_and_dont_care) ... ok
+test_generalist_rank_and_frozen (test_core.ModelTests.test_generalist_rank_and_frozen) ... skipped 'not this repository'
+test_stream_and_contributions (test_core.ModelTests.test_stream_and_contributions) ... ok
+test_uncertainty_reallocation_and_reject (test_core.ModelTests.test_uncertainty_reallocation_and_reject) ... skipped 'not this repository'
+test_resize_identity (test_core.SharedTests.test_resize_identity) ... ok
+test_rls_frozen (test_core.SharedTests.test_rls_frozen) ... ok
+test_rls_uncertainty_scaling (test_core.SharedTests.test_rls_uncertainty_scaling) ... ok
+test_specificity (test_core.SharedTests.test_specificity) ... ok
+test_weighted_statistics (test_core.SharedTests.test_weighted_statistics) ... ok
+test_zero_impact_neutral (test_core.SharedTests.test_zero_impact_neutral) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.181s
+
+OK (skipped=2)
